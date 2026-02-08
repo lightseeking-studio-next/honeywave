@@ -1,0 +1,1 @@
+{"required": true, "package": "lsk.lsk.honeywave.mixin", "mixins": ["MilkBucketItemMixin"], "client": [], "server": [], "compatibilityLevel": "JAVA_21", "injectors": {"defaultRequire": 1}}

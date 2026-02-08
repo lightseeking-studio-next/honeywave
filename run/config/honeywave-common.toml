@@ -1,0 +1,2 @@
+#Whether milk removes all potion effects (true) or keeps them (false)
+milkRemovesEffects = false

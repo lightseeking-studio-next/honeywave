@@ -1,0 +1,14 @@
+/
+/gamemode creative
+/gamemode survival
+/gamemode creative
+/gamemode survival
+/gamerule keepInventory true
+/gamemode creative
+/config showfile honeywave
+/config showfile honeywave COMMON
+/config showfile honeywave SERVER
+/config showfileclient honeywave
+/reload
+/gamemode survival
+/reload
